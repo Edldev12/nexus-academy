@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Edlawit Tsegaye | Front-End Developer Portfolio</title>
+
+    <meta name="description"
+        content="Pure HTML5 semantic portfolio of Edlawit Tsegaye, a software engineering student and front-end developer.">
+</head>
+
+<body>
+
+<header>
+    <h1>Edlawit Tsegaye</h1>
+
+    <nav aria-label="Main Navigation">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<main>
+
+    <!-- Hero Section -->
+    <section id="home">
+
+        <h1>Welcome to My Front-End Portfolio</h1>
+
+        <p>
+            Software Engineering student passionate about
+            Front-End Development, problem solving, and building useful applications.
+        </p>
+
+
+        <figure>
+            <img src="profile.jpg" 
+                 alt="Portrait of Edlawit Tsegaye"
+                 width="200">
+
+            <figcaption>
+                Front-End Developer Student
+            </figcaption>
+        </figure>
+
+    </section>
+
+
+
+    <!-- About Section -->
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <article>
+
+            <p>
+                My name is Edlawit Tsegaye. I am a Software Engineering student
+                interested in Full Stack Development and modern web technologies.
+            </p>
+
+            <p>
+                I enjoy learning HTML, CSS, JavaScript, Python, Java, and building
+                projects that improve my programming skills.
+            </p>
+
+        </article>
+
+    </section>
+
+
+
+    <!-- Skills Section -->
+    <section id="skills">
+
+        <h2>Technical Skills</h2>
+
+        <dl>
+
+            <dt>HTML5</dt>
+            <dd>Creating semantic and accessible web structures.</dd>
+
+            <dt>CSS</dt>
+            <dd>Designing responsive user interfaces.</dd>
+
+            <dt>JavaScript</dt>
+            <dd>Adding interactive behavior to websites.</dd>
+
+            <dt>Python</dt>
+            <dd>Problem solving and backend programming.</dd>
+
+            <dt>Java</dt>
+            <dd>Object-oriented programming and application development.</dd>
+
+        </dl>
+
+    </section>
+
+
+
+
+    <!-- Projects Section -->
+    <section id="projects">
+
+
+        <header>
+            <h2>My Projects</h2>
+
+            <nav aria-label="Project Navigation">
+                <a href="#calculator">Calculator</a> |
+                <a href="#hospital">Hospital System</a>
+            </nav>
+
+        </header>
+
+
+
+
+        <article id="calculator">
+
+            <hgroup>
+                <h3>Calculator Web Application</h3>
+                <p>Interactive calculator using HTML, CSS and JavaScript</p>
+            </hgroup>
+
+
+            <time datetime="2026-07-01">
+                Completed July 2026
+            </time>
+
+
+            <figure>
+
+                <img src="calculator.png"
+                     alt="Screenshot of calculator project"
+                     width="300">
+
+                <figcaption>
+                    Calculator Application Interface
+                </figcaption>
+
+            </figure>
+
+
+
+            <p>
+                Created a calculator with history,
+                keyboard support, and theme switching.
+            </p>
+
+
+            <p>
+                Achievement:
+                <mark>Implemented local storage history feature</mark>
+            </p>
+
+
+
+            <aside>
+
+                <p>
+                    Client/Author:
+                    Edlawit Tsegaye
+                </p>
+
+                <address>
+                    Email:
+                    edlawit@example.com
+                </address>
+
+            </aside>
+
+
+
+            <details>
+
+                <summary>
+                    Technical Specifications
+                </summary>
+
+                <p>
+                    Built with HTML5, CSS3, JavaScript,
+                    DOM manipulation, and browser storage.
+                </p>
+
+            </details>
+
+
+        </article>
+
+
+
+
+
+        <article id="hospital">
+
+
+            <hgroup>
+
+                <h3>Hospital Management System</h3>
+
+                <p>
+                    Full-stack healthcare management application
+                </p>
+
+            </hgroup>
+
+
+
+            <time datetime="2026-06-15">
+                Developed June 2026
+            </time>
+
+
+
+            <figure>
+
+
+                <video controls width="400">
+
+                    <source src="hospital-demo.mp4"
+                            type="video/mp4">
+
+                    <track src="captions.vtt"
+                           kind="captions"
+                           srclang="en"
+                           label="English">
+
+                    Your browser does not support video.
+
+                </video>
+
+
+                <figcaption>
+                    Hospital Management System Demonstration
+                </figcaption>
+
+
+            </figure>
+
+
+
+
+            <p>
+
+                Developed a system managing patients,
+                doctors, appointments, and medical records.
+
+            </p>
+
+
+            <p>
+
+                Project result:
+                <mark>Created secure role-based authentication</mark>
+
+            </p>
+
+
+
+            <aside>
+
+                <address>
+
+                    Developer:
+                    Edlawit Tsegaye
+
+                </address>
+
+            </aside>
+
+
+
+            <details>
+
+                <summary>
+                    Technology Stack
+                </summary>
+
+
+                <p>
+                    React, Spring Boot, MySQL, REST API,
+                    JWT Authentication.
+                </p>
+
+            </details>
+
+
+        </article>
+
+
+
+        <!-- Dialog -->
+        <button onclick="document.getElementById('contactDialog').showModal()">
+            Open Project Message
+        </button>
+
+
+        <dialog id="contactDialog">
+
+            <p>
+                Thank you for viewing my portfolio projects.
+            </p>
+
+
+            <button onclick="document.getElementById('contactDialog').close()">
+                Close
+            </button>
+
+
+        </dialog>
+
+
+    </section>
+
+
+
+
+
+    <!-- Contact Section -->
+
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+
+        <address>
+
+            Email:
+            edlawit@example.com
+
+            <br>
+
+            Location:
+            Addis Ababa, Ethiopia
+
+        </address>
+
+
+
+        <form>
+
+
+            <fieldset>
+
+                <legend>
+                    Contact Form
+                </legend>
+
+
+
+                <label for="name">
+                    Name:
+                </label>
+
+                <input type="text"
+                       id="name"
+                       name="name"
+                       required>
+
+
+                <br>
+
+
+
+                <label for="email">
+                    Email:
+                </label>
+
+
+                <input type="email"
+                       id="email"
+                       name="email"
+                       required>
+
+
+                <br>
+
+
+
+                <label for="service">
+                    Service:
+                </label>
+
+
+                <select id="service"
+                        name="service">
+
+
+                    <option>
+                        Web Development
+                    </option>
+
+
+                    <option>
+                        Collaboration
+                    </option>
+
+
+                    <option>
+                        Other
+                    </option>
+
+
+                </select>
+
+
+                <br>
+
+
+
+                <label for="message">
+                    Message:
+                </label>
+
+
+                <textarea id="message"
+                          name="message"
+                          rows="5"></textarea>
+
+
+                <br>
+
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+
+            </fieldset>
+
+
+        </form>
+
+
+    </section>
+
+
+</main>
+
+
+
+
+
+<footer>
+
+    <p>
+        © 2026 Edlawit Tsegaye.
+    </p>
+
+
+    <time datetime="2026-08-01">
+        Updated August 1, 2026
+    </time>
+
+
+</footer>
+
+
+</body>
+
+</html>
